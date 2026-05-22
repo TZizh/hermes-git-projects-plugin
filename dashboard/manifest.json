@@ -1,0 +1,14 @@
+{
+  "name": "hermes-git-projects",
+  "label": "Git Projects",
+  "description": "Replaces the default Projects dashboard with Git-aware project management: repo import, local clones, issues, Kanban todos, skills, and source control.",
+  "icon": "Code",
+  "version": "0.1.0",
+  "tab": {
+    "path": "/projects",
+    "override": "/projects",
+    "position": "after:skills"
+  },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}

@@ -1,0 +1,9 @@
+name: hermes-git-projects
+version: 0.1.0
+manifest_version: 1
+description: Git Projects dashboard plugin for Hermes: repo import, local clones, issue-to-Kanban todos, skill assignment, and source-control workflows.
+author: Rosalia + Zeo
+license: MIT
+homepage: https://github.com/TZizh/hermes-git-projects-plugin
+kind: dashboard
+provides_tools: []
